@@ -1,0 +1,112 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #000;
+}
+
+.container{
+    width: 800px;
+    margin: 10% auto 10%;
+    padding: 20px 20px;
+    background-color: rgb(197, 187, 187);
+    border-radius: 18px;
+}
+
+/* -------------section-1-------------- */
+.head{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    border-bottom: 1px solid rgb(97, 95, 95);
+    padding: 10px 0;
+}
+/* .head #name{
+    
+}
+.head #my-pic{
+       
+} */
+.head #my-pic img{
+    border: 3px solid white;
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+}
+
+/* ----------section-2------------ */
+.contact-summary{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+    border-bottom: 1px solid rgb(97, 95, 95);
+
+}
+#contact{
+    width: 30%;
+    line-height: 2;
+}
+
+#summary{
+    width: 70%;
+    padding: 0 20px;
+}
+
+#summary h4{
+    line-height: 2;
+}
+
+/* ----------section-3------------ */
+
+.other-info{
+    padding: 20px 0;
+    line-height: 2;
+    display: flex;
+}
+
+.other-info .left-section{
+    width: 30%;
+}
+
+.other-info .left-section .line{
+    height: 1px;
+    width: 100px;
+    background: #000;
+    margin-top: 10px;
+}
+.other-info .left-section #skills , #achievements , #languages{
+    margin-bottom: 20px;
+}
+.other-info .left-section #skills ul li{
+    margin-left: 20px;
+}
+.other-info .left-section #languages span{
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background: #171212;
+    border-radius: 50%;
+}
+.other-info .left-section #languages .white-dot{
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border: 2px solid black;
+    background-color:  rgb(197, 187, 187);
+    border-radius: 50%;
+}
+
+
+.other-info .right-section{
+    width: 70%;
+    padding: 0 20px;
+}
+.other-info .right-section #educations , #experience {
+    margin-bottom: 20px;
+}
+#projects a{
+    text-decoration: none;
+}
